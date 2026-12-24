@@ -94,6 +94,12 @@ redirect_from:
 - *2026.01-2027.12*, 78批中国博士后科学基金面上项目, 8万元, `主持`.
 - *2021.04-2023.03*, 四川省科技创新创业苗子工程, 8万元, `主持`.
 
+<span class='anchor' id='-honors'></span>
+
+# 🏅 荣誉奖项
+- *2026.11*, 2026 iGEM Competition（Undergrad Section）, **金奖**, 四川大学 SCU-WestChina 队, `指导教师`（Instructor）, 法国巴黎
+- *2026.10*, 第一届大学生生命科学挑战赛 西部赛区 研究生组, **三等奖**, 赛道一：AI大分子与多肽药物设计, 项目：AI闭环设计平台驱动淋巴管靶向多肽创制, `指导教师`, 四川大学
+
 <span class='anchor' id='-professions'></span>
 
 # 💻 工作经历

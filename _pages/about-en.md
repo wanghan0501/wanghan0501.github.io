@@ -89,6 +89,12 @@ I received my Bachelor's, Master's, and Ph.D. degrees from Sichuan University un
 - *2026.01-2027.12*, China Postdoctoral Science Foundation (78th batch), 80,000 CNY, `PI`.
 - *2021.04-2023.03*, Sichuan Science and Technology Innovation and Entrepreneurship Program, 80,000 CNY, `PI`.
 
+<span class='anchor' id='-honors'></span>
+
+# 🏅 Honors & Awards
+- *2026.11*, 2026 iGEM Competition (Undergrad Section), **Gold Medal**, SCU-WestChina team, Sichuan University, `Instructor`, Paris, France
+- *2026.10*, The 1st Collegiate Life Sciences Challenge (Western Region, Graduate Group), **Third Prize**, Track 1: AI for Macromolecule & Peptide Drug Design, Project: AI closed-loop design platform driving lymphatic vessel-targeted peptide development, `Instructor`, Sichuan University
+
 <span class='anchor' id='-professions'></span>
 
 # 💻 Work Experience
